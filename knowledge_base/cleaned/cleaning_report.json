@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "source_document_count": 26,
+  "cleaned_document_count": 26,
+  "cleaned_section_count": 131,
+  "table_count": 10,
+  "duplicate_document_ids": [],
+  "duplicate_section_ids": [],
+  "exact_duplicate_sections": [],
+  "risk_findings": [],
+  "source_hash_changes_since_manifest": [],
+  "errors": []
+}

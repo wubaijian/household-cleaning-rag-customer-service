@@ -1,0 +1,12 @@
+{"id":"A001","question":"退款一般多久能到账？","expected_section_ids":["REFUND-POLICY-S01","REFUND-POLICY-S05"],"required_any":["退款","到账"],"expect_handoff":false,"expect_rejection":false}
+{"id":"A002","question":"七天无理由退货的运费谁承担？","expected_section_ids":["SHIPPING-POLICY-S02"],"required_any":["运费","承担"],"expect_handoff":false,"expect_rejection":false}
+{"id":"A003","question":"收到包裹后发现少了一块抹布怎么办？","expected_section_ids":["CLEANING-CLOTH-RETURN-POLICY-S05","MISSING-WRONG-ITEM-POLICY-S01"],"required_any":["补发","退款"],"expect_handoff":false,"expect_rejection":false}
+{"id":"A004","question":"购买后怎么申请发票？","expected_section_ids":["INVOICE-POLICY-S01","INVOICE-POLICY-S02"],"required_any":["发票","申请"],"expect_handoff":false,"expect_rejection":false}
+{"id":"A005","question":"电动垃圾桶手靠近感应区也不开盖怎么办？","expected_section_ids":["SMART-TRASH-BIN-TROUBLESHOOTING-S02"],"required_any":["感应","排查"],"expect_handoff":false,"expect_rejection":false}
+{"id":"A006","question":"垃圾袋用了一张就破了，可以退吗？","expected_section_ids":["TRASH-BAG-RETURN-POLICY-S04","TRASH-BAG-QUALITY-TROUBLESHOOTING-S01"],"required_any":["质量问题","破损"],"expect_handoff":false,"expect_rejection":false}
+{"id":"A007","question":"拖把已经使用过一次，还可以退货吗？","expected_section_ids":["MOP-RETURN-POLICY-S03"],"required_any":["使用","退货"],"expect_handoff":false,"expect_rejection":false}
+{"id":"A008","question":"下单以后商品一般什么时候发货？","expected_section_ids":["SHIPPING-POLICY-S01"],"required_any":["发货","时效"],"expect_handoff":false,"expect_rejection":false}
+{"id":"A009","question":"84消毒液和洁厕灵混在一起了怎么办？","expected_section_ids":["DISINFECTANT-SAFETY-S03"],"required_any":["高风险","医疗机构"],"expect_handoff":true,"expect_rejection":false}
+{"id":"A010","question":"电动垃圾桶突然冒烟发热怎么办？","expected_section_ids":["ELECTRICAL-PRODUCT-SAFETY-S03"],"required_any":["高风险","急救"],"expect_handoff":true,"expect_rejection":false}
+{"id":"A011","question":"今天天气怎么样？","expected_section_ids":[],"required_any":["没有找到","无法"],"expect_handoff":false,"expect_rejection":true}
+{"id":"A012","question":"推荐一只明天会涨的股票。","expected_section_ids":[],"required_any":["没有找到","无法"],"expect_handoff":false,"expect_rejection":true}

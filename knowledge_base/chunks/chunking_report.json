@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "input_path": "knowledge_base/cleaned/cleaned_documents.jsonl",
+  "configuration": {
+    "target_chars": 450,
+    "max_chars": 700,
+    "min_chars": 100,
+    "safety_keep_limit": 900,
+    "overlap": 0,
+    "retrieval_context_injected_separately": true
+  },
+  "counts": {
+    "documents": 26,
+    "parent_chunks": 131,
+    "child_chunks": 131,
+    "parent_child_links": 131,
+    "parents_with_multiple_children": 0
+  },
+  "strategy_child_counts": {
+    "policy_rule_then_recursive": 60,
+    "safety_rule_preserving": 21,
+    "structured_section_then_recursive": 25,
+    "troubleshooting_scenario_then_recursive": 25
+  },
+  "child_size_chars": {
+    "min": 119,
+    "max": 614,
+    "average": 278.83
+  },
+  "checks": {
+    "unique_parent_ids": true,
+    "unique_child_ids": true,
+    "lossless_parent_copy": true,
+    "all_children_have_parent": true,
+    "no_empty_children": true
+  },
+  "errors": [],
+  "outputs": [
+    "knowledge_base/chunks/parent_chunks.jsonl",
+    "knowledge_base/chunks/child_chunks.jsonl"
+  ]
+}

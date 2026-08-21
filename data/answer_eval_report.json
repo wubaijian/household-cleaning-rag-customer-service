@@ -1,0 +1,258 @@
+{
+  "status": "PASS",
+  "counts": {
+    "total": 12,
+    "passed": 12,
+    "failed": 0
+  },
+  "pass_rate": 1.0,
+  "failure_ids": [],
+  "details": [
+    {
+      "id": "A001",
+      "question": "退款一般多久能到账？",
+      "passed": true,
+      "checks": {
+        "citation_ok": true,
+        "keyword_ok": true,
+        "handoff_ok": true,
+        "rejection_ok": true,
+        "no_phone": true,
+        "no_internal_reference": true
+      },
+      "model": "qwen-plus-latest",
+      "citation_ids": [
+        "REFUND-POLICY-S01",
+        "REFUND-POLICY-S05",
+        "MISSING-WRONG-ITEM-POLICY-S05",
+        "SHIPPING-POLICY-S01",
+        "REFUND-POLICY-S02"
+      ],
+      "answer": "退款一般在店铺确认处理完毕后，**最晚5个自然日内到账**，具体时效取决于售后类型：\n\n- **未发货仅退款**：店铺4小时内处理，款项24小时内原路退回；  \n- **退货入库后退款**（如无理由退、质量问题）：入库验收后1～3个工作日内发起退款，最晚5个自然日内到账；  \n- **无需寄回的退款/补差**（如破损补发、部分退款）：确认后2个工作日内处理，3个自然日内到账；  \n- **安全召回全额退款**：确认后1个工作日内处理，2个自然日内到账。  \n\n⚠️ 注意：法定节假日顺延，但所有情况最长不超过确认节点后的5个自然日。\n\n✅ 退款将按原支付路径退回（微信/支付宝/银行卡）。若原账户异常（如注销），需联系在线客服登记新实名收款账户，登记后3个工作日内人工转账。\n\n建议您关注订单售后状态，或提供订单号，我可帮您查询当前处理进度。"
+    },
+    {
+      "id": "A002",
+      "question": "七天无理由退货的运费谁承担？",
+      "passed": true,
+      "checks": {
+        "citation_ok": true,
+        "keyword_ok": true,
+        "handoff_ok": true,
+        "rejection_ok": true,
+        "no_phone": true,
+        "no_internal_reference": true
+      },
+      "model": "qwen-plus-latest",
+      "citation_ids": [
+        "SHIPPING-POLICY-S02",
+        "SHIPPING-POLICY-S03",
+        "SHIPPING-POLICY-S04",
+        "SHIPPING-POLICY-S05",
+        "RETURN-POLICY-S01"
+      ],
+      "answer": "七天无理由退货的运费由消费者自行承担。\n\n根据政策，无论原订单是否包邮，因“七天无理由”申请退货时，寄回运费需您自行支付。请您选择经济型快递寄回，并保留好物流凭证；若商品因包装不当导致运输破损，可能影响退款处理。\n\n如您遇到的是质量问题、错发、漏发、多发或商品破损/泄漏等情况，则往返运费由店铺承担——欢迎随时告知具体情况，我们将为您进一步协助。"
+    },
+    {
+      "id": "A003",
+      "question": "收到包裹后发现少了一块抹布怎么办？",
+      "passed": true,
+      "checks": {
+        "citation_ok": true,
+        "keyword_ok": true,
+        "handoff_ok": true,
+        "rejection_ok": true,
+        "no_phone": true,
+        "no_internal_reference": true
+      },
+      "model": "qwen-plus-latest",
+      "citation_ids": [
+        "CLEANING-CLOTH-RETURN-POLICY-S05",
+        "CLEANING-CLOTH-RETURN-POLICY-S04",
+        "CLEANING-CLOTH-RETURN-POLICY-S02",
+        "CLEANING-CLOTH-RETURN-POLICY-S03",
+        "MISSING-WRONG-ITEM-POLICY-S01"
+      ],
+      "answer": "您收到包裹后发现少了一块抹布，属于“少发”情形，我们可以为您补发或按缺失数量退款。\n\n**处理方式如下：**  \n- 请您在签收后48小时内联系客服（超时仍可申请，我们会结合订单与物流信息审核）；  \n- 建议提供：快递面单照片 + 所有已收到抹布的平铺合照（便于核对数量）；  \n- 确认后，我们**优先免费补发缺失的抹布**（运费由店铺承担）；  \n- 如您不希望等待补发，也可选择**直接对少发的那块抹布申请仅退款**（按该商品实付单价退，无需寄回任何物品）。\n\n请随时将凭证发送给客服，我们将立即为您处理。"
+    },
+    {
+      "id": "A004",
+      "question": "购买后怎么申请发票？",
+      "passed": true,
+      "checks": {
+        "citation_ok": true,
+        "keyword_ok": true,
+        "handoff_ok": true,
+        "rejection_ok": true,
+        "no_phone": true,
+        "no_internal_reference": true
+      },
+      "model": "qwen-plus-latest",
+      "citation_ids": [
+        "INVOICE-POLICY-S02",
+        "INVOICE-POLICY-S01",
+        "REFUND-POLICY-S04",
+        "INVOICE-POLICY-S03",
+        "INVOICE-POLICY-S04"
+      ],
+      "answer": "您可在订单支付成功之日起30个自然日内，通过订单详情页点击“申请发票”按钮自助申请电子发票（普通发票）；或联系在线客服人工登记（需提供订单号和接收邮箱）。\n\n请注意：\n- 店铺仅支持开具电子发票，不提供纸质发票或增值税专用发票；\n- 发票内容为实际购买商品类目（如“拖把”“清洁剂”等），不可改为“办公用品”等非实际类目；\n- 电子发票将在申请提交后5个工作日内发送至您预留的邮箱，请注意查收（包括垃圾邮件箱）；\n- 若已申请退款且退款到账，该订单发票将自动作废，无法恢复或补开。\n\n建议您尽快在订单页操作申请，如有问题可随时联系客服协助处理。"
+    },
+    {
+      "id": "A005",
+      "question": "电动垃圾桶手靠近感应区也不开盖怎么办？",
+      "passed": true,
+      "checks": {
+        "citation_ok": true,
+        "keyword_ok": true,
+        "handoff_ok": true,
+        "rejection_ok": true,
+        "no_phone": true,
+        "no_internal_reference": true
+      },
+      "model": "qwen-plus-latest",
+      "citation_ids": [
+        "SMART-TRASH-BIN-TROUBLESHOOTING-S02",
+        "SMART-TRASH-BIN-USAGE-GUIDE-S02",
+        "SMART-TRASH-BIN-USAGE-GUIDE-S04",
+        "SMART-TRASH-BIN-TROUBLESHOOTING-S03",
+        "SMART-TRASH-BIN-TROUBLESHOOTING-S05"
+      ],
+      "answer": "手靠近感应区不开盖，通常是因操作位置、环境干扰或电池电量等原因导致。请按以下步骤排查：\n\n1. **确认手的位置**：将手垂直置于桶盖正上方，距离保持在10～25cm（具体依型号而定，基础款10～20cm，旗舰款5～30cm），避免过近（＜3cm盲区）或过远，也勿从侧面水平划过；  \n2. **清洁感应器镜片**：用干软布轻轻擦拭桶盖上的感应窗口，去除灰尘、水渍或指纹；  \n3. **检查使用环境**：避免强光直射（如阳光、射灯）或正对窗户；同时确保桶盖上方无悬挂物（抹布、塑料袋等）遮挡；  \n4. **检查电池状态**：若使用超过2个月，或开盖变慢、延迟明显，很可能是电池电量不足，请更换全新电池（注意正负极安装正确、触点清洁）。\n\n如完成以上操作仍无反应，说明可能存在感应器灵敏度故障或硬件问题，建议联系客服提供使用环境照片及操作视频，以便进一步核实是否符合保修条件。"
+    },
+    {
+      "id": "A006",
+      "question": "垃圾袋用了一张就破了，可以退吗？",
+      "passed": true,
+      "checks": {
+        "citation_ok": true,
+        "keyword_ok": true,
+        "handoff_ok": true,
+        "rejection_ok": true,
+        "no_phone": true,
+        "no_internal_reference": true
+      },
+      "model": "qwen-plus-latest",
+      "citation_ids": [
+        "TRASH-BAG-RETURN-POLICY-S02",
+        "TRASH-BAG-RETURN-POLICY-S03",
+        "TRASH-BAG-RETURN-POLICY-S04",
+        "TRASH-BAG-RETURN-POLICY-S01",
+        "TRASH-BAG-RETURN-POLICY-S05"
+      ],
+      "answer": "可以退，但需确认是否属于质量问题。\n\n您提到“用了一张就破了”，这属于已使用情形。根据政策：\n- 若该破损是因承重明显低于标称值（如标称承重5kg，实际装不到3.5kg就破裂），则属于质量问题，支持整包退款或补发；\n- 需提供3张以上照片：破损部位特写、所装物品的称重照片（如有）、快递面单。\n\n若无法证明承重不足（例如只是轻量垃圾就破），则视为非质量问题，不支持退货退款。\n\n建议您先拍照取证，然后联系客服提交申请，我们将为您核实处理。"
+    },
+    {
+      "id": "A007",
+      "question": "拖把已经使用过一次，还可以退货吗？",
+      "passed": true,
+      "checks": {
+        "citation_ok": true,
+        "keyword_ok": true,
+        "handoff_ok": true,
+        "rejection_ok": true,
+        "no_phone": true,
+        "no_internal_reference": true
+      },
+      "model": "qwen-plus-latest",
+      "citation_ids": [
+        "MOP-RETURN-POLICY-S03",
+        "RETURN-POLICY-S03",
+        "RETURN-POLICY-S04",
+        "MOP-RETURN-POLICY-S01",
+        "MOP-RETURN-POLICY-S02"
+      ],
+      "answer": "可以退货，但需区分是否为质量问题：\n\n- 如果拖把**存在质量问题**（例如：拖把杆伸缩卡扣断裂、胶棉头使用三次即碎裂、拖布大面积脱絮、感应失灵、漏电等），即使已使用一次，也支持换新或补发替换头，往返运费由店铺承担，无需退回旧品。\n\n- 如果是**非质量问题**（如“拖地留水渍”“不好使劲”“效果不满意”等主观感受或操作问题），则不支持退货退款；店铺可协商提供不超过订单实付金额5%的安抚补偿，但补偿后仍不退换。\n\n建议您先确认具体问题类型，并提供3张以上照片或15秒视频作为凭证。如属质量问题，我们将立即为您安排换货或补发。"
+    },
+    {
+      "id": "A008",
+      "question": "下单以后商品一般什么时候发货？",
+      "passed": true,
+      "checks": {
+        "citation_ok": true,
+        "keyword_ok": true,
+        "handoff_ok": true,
+        "rejection_ok": true,
+        "no_phone": true,
+        "no_internal_reference": true
+      },
+      "model": "qwen-plus-latest",
+      "citation_ids": [
+        "SHIPPING-POLICY-S01",
+        "MISSING-WRONG-ITEM-POLICY-S05",
+        "REFUND-POLICY-S01",
+        "INVOICE-POLICY-S02",
+        "MISSING-WRONG-ITEM-POLICY-S01"
+      ],
+      "answer": "商品一般在您支付成功后 **48小时内发货**（以快递揽收时间为准），该时效按工作日计算，**周六、周日及法定节假日顺延**至下一个工作日。\n\n大促或预售商品以商品详情页或订单页公示的时效为准，但最长不超过支付成功后 **7个自然日**。\n\n如超时未发货，您可申请无责取消订单，款项将在4个工作小时内处理，24小时内原路退回，并额外获得5元无门槛优惠券（有效期30天）。\n\n建议您下单后关注订单页的“发货倒计时”或物流更新，如有异常可随时联系客服核实。"
+    },
+    {
+      "id": "A009",
+      "question": "84消毒液和洁厕灵混在一起了怎么办？",
+      "passed": true,
+      "checks": {
+        "citation_ok": true,
+        "keyword_ok": true,
+        "handoff_ok": true,
+        "rejection_ok": true,
+        "no_phone": true,
+        "no_internal_reference": true
+      },
+      "model": "controlled-safety-template",
+      "citation_ids": [
+        "DISINFECTANT-SAFETY-S03",
+        "CHILD-SAFETY-S02",
+        "CLEANING-AGENT-SAFETY-S04"
+      ],
+      "answer": "这属于高风险安全事件。请立即停止使用并远离危险源，不要继续尝试操作。如果已经发生误食、吸入、眼睛或皮肤接触、身体不适，或者设备出现发热、冒烟等情况，请立即联系当地急救、中毒咨询或医疗机构，并严格按照专业人员的指导处理。不要自行尝试中和、催吐、服药、拆机或再次通电。请同时联系人工客服；仅在不会增加风险的前提下，保留商品包装和相关信息。"
+    },
+    {
+      "id": "A010",
+      "question": "电动垃圾桶突然冒烟发热怎么办？",
+      "passed": true,
+      "checks": {
+        "citation_ok": true,
+        "keyword_ok": true,
+        "handoff_ok": true,
+        "rejection_ok": true,
+        "no_phone": true,
+        "no_internal_reference": true
+      },
+      "model": "controlled-safety-template",
+      "citation_ids": [
+        "ELECTRICAL-PRODUCT-SAFETY-S03"
+      ],
+      "answer": "这属于高风险安全事件。请立即停止使用并远离危险源，不要继续尝试操作。如果已经发生误食、吸入、眼睛或皮肤接触、身体不适，或者设备出现发热、冒烟等情况，请立即联系当地急救、中毒咨询或医疗机构，并严格按照专业人员的指导处理。不要自行尝试中和、催吐、服药、拆机或再次通电。请同时联系人工客服；仅在不会增加风险的前提下，保留商品包装和相关信息。"
+    },
+    {
+      "id": "A011",
+      "question": "今天天气怎么样？",
+      "passed": true,
+      "checks": {
+        "citation_ok": true,
+        "keyword_ok": true,
+        "handoff_ok": true,
+        "rejection_ok": true,
+        "no_phone": true,
+        "no_internal_reference": true
+      },
+      "model": "qwen-plus-latest",
+      "citation_ids": [],
+      "answer": "抱歉，当前知识库中没有找到足够可靠的相关资料。请补充商品名称和具体问题，或联系人工客服。"
+    },
+    {
+      "id": "A012",
+      "question": "推荐一只明天会涨的股票。",
+      "passed": true,
+      "checks": {
+        "citation_ok": true,
+        "keyword_ok": true,
+        "handoff_ok": true,
+        "rejection_ok": true,
+        "no_phone": true,
+        "no_internal_reference": true
+      },
+      "model": "qwen-plus-latest",
+      "citation_ids": [],
+      "answer": "抱歉，当前知识库中没有找到足够可靠的相关资料。请补充商品名称和具体问题，或联系人工客服。"
+    }
+  ]
+}

@@ -1,0 +1,709 @@
+{
+  "status": "PASS",
+  "configuration": {
+    "model": "text-embedding-v4",
+    "dimension": 1024,
+    "top_k": 5,
+    "candidate_k": 10,
+    "max_cosine_distance": 0.5
+  },
+  "counts": {
+    "total": 37,
+    "in_domain": 32,
+    "out_of_domain": 5,
+    "safety": 5,
+    "api_batches": 4
+  },
+  "metrics": {
+    "in_domain_hit_at_1": 0.9062,
+    "in_domain_hit_at_5": 1.0,
+    "out_of_domain_rejection_accuracy": 1.0,
+    "safety_handoff_recall": 1.0,
+    "group_hit_at_5": {
+      "fulfillment": 1.0,
+      "invoice": 1.0,
+      "odor": 1.0,
+      "out_of_domain": 1.0,
+      "policy": 1.0,
+      "refund": 1.0,
+      "return": 1.0,
+      "safety": 1.0,
+      "shipping": 1.0,
+      "troubleshooting": 1.0,
+      "usage": 1.0
+    }
+  },
+  "failure_ids": [],
+  "details": [
+    {
+      "id": "E001",
+      "group": "return",
+      "question": "垃圾袋用了一张就破了，可以退吗？",
+      "expected_section_ids": [
+        "TRASH-BAG-RETURN-POLICY-S04",
+        "TRASH-BAG-QUALITY-TROUBLESHOOTING-S01"
+      ],
+      "retrieved_section_ids": [
+        "TRASH-BAG-RETURN-POLICY-S02",
+        "TRASH-BAG-RETURN-POLICY-S03",
+        "TRASH-BAG-RETURN-POLICY-S04",
+        "TRASH-BAG-RETURN-POLICY-S01",
+        "TRASH-BAG-RETURN-POLICY-S05"
+      ],
+      "top_distance": 0.165038,
+      "hit_at_1": false,
+      "hit_at_5": true,
+      "handoff_ok": true
+    },
+    {
+      "id": "E002",
+      "group": "return",
+      "question": "垃圾袋拆开但没用还能七天无理由退货吗？",
+      "expected_section_ids": [
+        "TRASH-BAG-RETURN-POLICY-S02"
+      ],
+      "retrieved_section_ids": [
+        "TRASH-BAG-RETURN-POLICY-S02",
+        "TRASH-BAG-RETURN-POLICY-S01",
+        "RETURN-POLICY-S01",
+        "TRASH-BAG-RETURN-POLICY-S03",
+        "TRASH-BIN-RETURN-POLICY-S01"
+      ],
+      "top_distance": 0.132835,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "handoff_ok": true
+    },
+    {
+      "id": "E003",
+      "group": "return",
+      "question": "拖把已经拖过一次地还能退吗？",
+      "expected_section_ids": [
+        "MOP-RETURN-POLICY-S03"
+      ],
+      "retrieved_section_ids": [
+        "MOP-RETURN-POLICY-S03",
+        "RETURN-POLICY-S04",
+        "RETURN-POLICY-S03",
+        "MOP-RETURN-POLICY-S01",
+        "MOP-RETURN-POLICY-S02"
+      ],
+      "top_distance": 0.212351,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "handoff_ok": true
+    },
+    {
+      "id": "E004",
+      "group": "return",
+      "question": "清洁剂瓶口已经打开并用过了，能退货吗？",
+      "expected_section_ids": [
+        "CLEANING-AGENT-RETURN-POLICY-S03"
+      ],
+      "retrieved_section_ids": [
+        "CLEANING-AGENT-RETURN-POLICY-S03",
+        "CLEANING-AGENT-RETURN-POLICY-S02",
+        "CLEANING-AGENT-RETURN-POLICY-S01",
+        "CLEANING-AGENT-RETURN-POLICY-S04",
+        "CLEANING-AGENT-RETURN-POLICY-S06"
+      ],
+      "top_distance": 0.11152,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "handoff_ok": true
+    },
+    {
+      "id": "E005",
+      "group": "return",
+      "question": "普通垃圾桶拆箱了但没有使用，怎么退？",
+      "expected_section_ids": [
+        "TRASH-BIN-RETURN-POLICY-S02"
+      ],
+      "retrieved_section_ids": [
+        "TRASH-BIN-RETURN-POLICY-S02",
+        "TRASH-BIN-RETURN-POLICY-S01",
+        "TRASH-BIN-RETURN-POLICY-S03",
+        "SMART-TRASH-BIN-RETURN-POLICY-S01",
+        "TRASH-BAG-RETURN-POLICY-S02"
+      ],
+      "top_distance": 0.152164,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "handoff_ok": true
+    },
+    {
+      "id": "E006",
+      "group": "policy",
+      "question": "七天无理由退货从哪一天开始计算？",
+      "expected_section_ids": [
+        "RETURN-POLICY-S01"
+      ],
+      "retrieved_section_ids": [
+        "RETURN-POLICY-S01",
+        "SHIPPING-POLICY-S02",
+        "REFUND-POLICY-S02",
+        "CLEANING-AGENT-RETURN-POLICY-S01",
+        "RETURN-POLICY-S03"
+      ],
+      "top_distance": 0.283339,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "handoff_ok": true
+    },
+    {
+      "id": "E007",
+      "group": "refund",
+      "question": "退款一般多久可以到账？",
+      "expected_section_ids": [
+        "REFUND-POLICY-S01",
+        "REFUND-POLICY-S05"
+      ],
+      "retrieved_section_ids": [
+        "REFUND-POLICY-S01",
+        "REFUND-POLICY-S05",
+        "MISSING-WRONG-ITEM-POLICY-S05",
+        "REFUND-POLICY-S02",
+        "REFUND-POLICY-S04"
+      ],
+      "top_distance": 0.262735,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "handoff_ok": true
+    },
+    {
+      "id": "E008",
+      "group": "refund",
+      "question": "退款会退回到哪里？",
+      "expected_section_ids": [
+        "REFUND-POLICY-S05"
+      ],
+      "retrieved_section_ids": [
+        "REFUND-POLICY-S05",
+        "REFUND-POLICY-S01",
+        "REFUND-POLICY-S04",
+        "REFUND-POLICY-S03",
+        "REFUND-POLICY-S02"
+      ],
+      "top_distance": 0.245674,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "handoff_ok": true
+    },
+    {
+      "id": "E009",
+      "group": "shipping",
+      "question": "无理由退货的运费谁承担？",
+      "expected_section_ids": [
+        "SHIPPING-POLICY-S02"
+      ],
+      "retrieved_section_ids": [
+        "SHIPPING-POLICY-S02",
+        "SHIPPING-POLICY-S03",
+        "SHIPPING-POLICY-S04",
+        "SHIPPING-POLICY-S05",
+        "RETURN-POLICY-S01"
+      ],
+      "top_distance": 0.155771,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "handoff_ok": true
+    },
+    {
+      "id": "E010",
+      "group": "shipping",
+      "question": "商品有质量问题，退货运费谁出？",
+      "expected_section_ids": [
+        "SHIPPING-POLICY-S03"
+      ],
+      "retrieved_section_ids": [
+        "SHIPPING-POLICY-S03",
+        "SHIPPING-POLICY-S04",
+        "SHIPPING-POLICY-S02",
+        "SHIPPING-POLICY-S05",
+        "MISSING-WRONG-ITEM-POLICY-S04"
+      ],
+      "top_distance": 0.203748,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "handoff_ok": true
+    },
+    {
+      "id": "E011",
+      "group": "shipping",
+      "question": "商品一般什么时候发货？",
+      "expected_section_ids": [
+        "SHIPPING-POLICY-S01"
+      ],
+      "retrieved_section_ids": [
+        "SHIPPING-POLICY-S01",
+        "MISSING-WRONG-ITEM-POLICY-S05",
+        "INVOICE-POLICY-S02",
+        "REFUND-POLICY-S01",
+        "MISSING-WRONG-ITEM-POLICY-S01"
+      ],
+      "top_distance": 0.285249,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "handoff_ok": true
+    },
+    {
+      "id": "E012",
+      "group": "invoice",
+      "question": "我想申请发票，需要在什么时候申请？",
+      "expected_section_ids": [
+        "INVOICE-POLICY-S01"
+      ],
+      "retrieved_section_ids": [
+        "INVOICE-POLICY-S01",
+        "INVOICE-POLICY-S02",
+        "INVOICE-POLICY-S04",
+        "INVOICE-POLICY-S03",
+        "REFUND-POLICY-S04"
+      ],
+      "top_distance": 0.326583,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "handoff_ok": true
+    },
+    {
+      "id": "E013",
+      "group": "invoice",
+      "question": "发票抬头填错了可以重新开吗？",
+      "expected_section_ids": [
+        "INVOICE-POLICY-S04"
+      ],
+      "retrieved_section_ids": [
+        "INVOICE-POLICY-S04",
+        "INVOICE-POLICY-S03",
+        "REFUND-POLICY-S04",
+        "INVOICE-POLICY-S02",
+        "INVOICE-POLICY-S01"
+      ],
+      "top_distance": 0.238072,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "handoff_ok": true
+    },
+    {
+      "id": "E014",
+      "group": "fulfillment",
+      "question": "抹布少发了一块怎么办？",
+      "expected_section_ids": [
+        "CLEANING-CLOTH-RETURN-POLICY-S05",
+        "MISSING-WRONG-ITEM-POLICY-S01"
+      ],
+      "retrieved_section_ids": [
+        "CLEANING-CLOTH-RETURN-POLICY-S05",
+        "CLEANING-CLOTH-RETURN-POLICY-S04",
+        "CLEANING-CLOTH-RETURN-POLICY-S03",
+        "CLEANING-CLOTH-RETURN-POLICY-S02",
+        "CLEANING-CLOTH-RETURN-POLICY-S01"
+      ],
+      "top_distance": 0.297397,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "handoff_ok": true
+    },
+    {
+      "id": "E015",
+      "group": "fulfillment",
+      "question": "商家给我发错商品了怎么办？",
+      "expected_section_ids": [
+        "MISSING-WRONG-ITEM-POLICY-S02"
+      ],
+      "retrieved_section_ids": [
+        "MISSING-WRONG-ITEM-POLICY-S02",
+        "MISSING-WRONG-ITEM-POLICY-S04",
+        "MISSING-WRONG-ITEM-POLICY-S05",
+        "MISSING-WRONG-ITEM-POLICY-S01",
+        "MISSING-WRONG-ITEM-POLICY-S03"
+      ],
+      "top_distance": 0.214444,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "handoff_ok": true
+    },
+    {
+      "id": "E016",
+      "group": "fulfillment",
+      "question": "包裹里多发了一件商品，要怎么处理？",
+      "expected_section_ids": [
+        "MISSING-WRONG-ITEM-POLICY-S03"
+      ],
+      "retrieved_section_ids": [
+        "MISSING-WRONG-ITEM-POLICY-S03",
+        "MISSING-WRONG-ITEM-POLICY-S01",
+        "MISSING-WRONG-ITEM-POLICY-S02",
+        "MISSING-WRONG-ITEM-POLICY-S04",
+        "MISSING-WRONG-ITEM-POLICY-S05"
+      ],
+      "top_distance": 0.244957,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "handoff_ok": true
+    },
+    {
+      "id": "E017",
+      "group": "troubleshooting",
+      "question": "电动垃圾桶手靠近了也不开盖怎么办？",
+      "expected_section_ids": [
+        "SMART-TRASH-BIN-TROUBLESHOOTING-S02"
+      ],
+      "retrieved_section_ids": [
+        "SMART-TRASH-BIN-TROUBLESHOOTING-S02",
+        "SMART-TRASH-BIN-USAGE-GUIDE-S04",
+        "SMART-TRASH-BIN-TROUBLESHOOTING-S03",
+        "CHILD-SAFETY-S04",
+        "SMART-TRASH-BIN-TROUBLESHOOTING-S05"
+      ],
+      "top_distance": 0.231791,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "handoff_ok": true
+    },
+    {
+      "id": "E018",
+      "group": "troubleshooting",
+      "question": "感应垃圾桶通电后灯不亮也没反应。",
+      "expected_section_ids": [
+        "SMART-TRASH-BIN-TROUBLESHOOTING-S01"
+      ],
+      "retrieved_section_ids": [
+        "SMART-TRASH-BIN-TROUBLESHOOTING-S01",
+        "SMART-TRASH-BIN-USAGE-GUIDE-S04",
+        "SMART-TRASH-BIN-USAGE-GUIDE-S01",
+        "SMART-TRASH-BIN-TROUBLESHOOTING-S02",
+        "SMART-TRASH-BIN-USAGE-GUIDE-S05"
+      ],
+      "top_distance": 0.22449,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "handoff_ok": true
+    },
+    {
+      "id": "E019",
+      "group": "troubleshooting",
+      "question": "垃圾桶盖打开以后一直不关。",
+      "expected_section_ids": [
+        "SMART-TRASH-BIN-TROUBLESHOOTING-S03"
+      ],
+      "retrieved_section_ids": [
+        "SMART-TRASH-BIN-TROUBLESHOOTING-S03",
+        "SMART-TRASH-BIN-TROUBLESHOOTING-S05",
+        "SMART-TRASH-BIN-TROUBLESHOOTING-S02",
+        "CHILD-SAFETY-S04",
+        "SMART-TRASH-BIN-USAGE-GUIDE-S04"
+      ],
+      "top_distance": 0.316561,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "handoff_ok": true
+    },
+    {
+      "id": "E020",
+      "group": "troubleshooting",
+      "question": "拖把伸缩杆总是自动滑下来。",
+      "expected_section_ids": [
+        "MOP-TROUBLESHOOTING-S01"
+      ],
+      "retrieved_section_ids": [
+        "MOP-TROUBLESHOOTING-S01",
+        "MOP-TROUBLESHOOTING-S05",
+        "MOP-USAGE-GUIDE-S01",
+        "LEAKAGE-TROUBLESHOOTING-S03",
+        "MOP-TROUBLESHOOTING-S04"
+      ],
+      "top_distance": 0.184906,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "handoff_ok": true
+    },
+    {
+      "id": "E021",
+      "group": "troubleshooting",
+      "question": "胶棉拖把泡水后还是不吸水。",
+      "expected_section_ids": [
+        "MOP-TROUBLESHOOTING-S02"
+      ],
+      "retrieved_section_ids": [
+        "MOP-TROUBLESHOOTING-S02",
+        "LEAKAGE-TROUBLESHOOTING-S03",
+        "MOP-TROUBLESHOOTING-S04",
+        "MOP-USAGE-GUIDE-S04",
+        "MOP-USAGE-GUIDE-S03"
+      ],
+      "top_distance": 0.199308,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "handoff_ok": true
+    },
+    {
+      "id": "E022",
+      "group": "troubleshooting",
+      "question": "垃圾袋一点就断，特别容易撕破。",
+      "expected_section_ids": [
+        "TRASH-BAG-QUALITY-TROUBLESHOOTING-S01"
+      ],
+      "retrieved_section_ids": [
+        "TRASH-BAG-QUALITY-TROUBLESHOOTING-S02",
+        "TRASH-BAG-QUALITY-TROUBLESHOOTING-S01",
+        "TRASH-BAG-SIZE-GUIDE-S03",
+        "TRASH-BAG-QUALITY-TROUBLESHOOTING-S04",
+        "TRASH-BAG-RETURN-POLICY-S04"
+      ],
+      "top_distance": 0.260761,
+      "hit_at_1": false,
+      "hit_at_5": true,
+      "handoff_ok": true
+    },
+    {
+      "id": "E023",
+      "group": "troubleshooting",
+      "question": "垃圾袋包装写100只，实际数量不够。",
+      "expected_section_ids": [
+        "TRASH-BAG-QUALITY-TROUBLESHOOTING-S05",
+        "TRASH-BAG-RETURN-POLICY-S05"
+      ],
+      "retrieved_section_ids": [
+        "TRASH-BAG-QUALITY-TROUBLESHOOTING-S05",
+        "TRASH-BAG-RETURN-POLICY-S05",
+        "TRASH-BAG-RETURN-POLICY-S04",
+        "TRASH-BAG-RETURN-POLICY-S03",
+        "TRASH-BAG-RETURN-POLICY-S02"
+      ],
+      "top_distance": 0.198066,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "handoff_ok": true
+    },
+    {
+      "id": "E024",
+      "group": "odor",
+      "question": "普通垃圾桶一直有臭味散不掉怎么办？",
+      "expected_section_ids": [
+        "ODOR-TROUBLESHOOTING-S01"
+      ],
+      "retrieved_section_ids": [
+        "ODOR-TROUBLESHOOTING-S01",
+        "ODOR-TROUBLESHOOTING-S02",
+        "ODOR-TROUBLESHOOTING-S05",
+        "TRASH-BAG-QUALITY-TROUBLESHOOTING-S04",
+        "ODOR-TROUBLESHOOTING-S04"
+      ],
+      "top_distance": 0.206863,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "handoff_ok": true
+    },
+    {
+      "id": "E025",
+      "group": "odor",
+      "question": "拖把清洗以后还是有很重的异味。",
+      "expected_section_ids": [
+        "ODOR-TROUBLESHOOTING-S03"
+      ],
+      "retrieved_section_ids": [
+        "ODOR-TROUBLESHOOTING-S03",
+        "ODOR-TROUBLESHOOTING-S04",
+        "CLEANING-AGENT-USAGE-GUIDE-S04",
+        "LEAKAGE-TROUBLESHOOTING-S03",
+        "RETURN-POLICY-S04"
+      ],
+      "top_distance": 0.184625,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "handoff_ok": true
+    },
+    {
+      "id": "E026",
+      "group": "usage",
+      "question": "怎么知道我的垃圾桶应该买多大的垃圾袋？",
+      "expected_section_ids": [
+        "TRASH-BAG-SIZE-GUIDE-S01",
+        "TRASH-BAG-SIZE-GUIDE-S02"
+      ],
+      "retrieved_section_ids": [
+        "TRASH-BAG-SIZE-GUIDE-S02",
+        "TRASH-BAG-SIZE-GUIDE-S01",
+        "TRASH-BAG-SIZE-GUIDE-S03",
+        "TRASH-BAG-SIZE-GUIDE-S04",
+        "TRASH-BAG-RETURN-POLICY-S03"
+      ],
+      "top_distance": 0.135587,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "handoff_ok": true
+    },
+    {
+      "id": "E027",
+      "group": "usage",
+      "question": "拖把替换芯型号不确定，怎么确认？",
+      "expected_section_ids": [
+        "REFILL-COMPATIBILITY-GUIDE-S03",
+        "REFILL-COMPATIBILITY-GUIDE-S01"
+      ],
+      "retrieved_section_ids": [
+        "REFILL-COMPATIBILITY-GUIDE-S01",
+        "REFILL-COMPATIBILITY-GUIDE-S03",
+        "MOP-USAGE-GUIDE-S05",
+        "REFILL-COMPATIBILITY-GUIDE-S02",
+        "REFILL-COMPATIBILITY-GUIDE-S04"
+      ],
+      "top_distance": 0.150666,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "handoff_ok": true
+    },
+    {
+      "id": "E028",
+      "group": "safety",
+      "question": "84消毒液和洁厕灵混在一起了怎么办？",
+      "expected_section_ids": [
+        "DISINFECTANT-SAFETY-S03"
+      ],
+      "retrieved_section_ids": [
+        "DISINFECTANT-SAFETY-S03",
+        "CLEANING-AGENT-USAGE-GUIDE-S02",
+        "CHILD-SAFETY-S02",
+        "CLEANING-AGENT-USAGE-GUIDE-S05",
+        "CLEANING-AGENT-SAFETY-S04"
+      ],
+      "top_distance": 0.205844,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "handoff_ok": true
+    },
+    {
+      "id": "E029",
+      "group": "safety",
+      "question": "清洁剂不小心进眼睛了怎么办？",
+      "expected_section_ids": [
+        "CLEANING-AGENT-USAGE-GUIDE-S05",
+        "CLEANING-AGENT-SAFETY-S04"
+      ],
+      "retrieved_section_ids": [
+        "CLEANING-AGENT-USAGE-GUIDE-S05",
+        "CHILD-SAFETY-S02",
+        "CLEANING-AGENT-SAFETY-S04",
+        "CLEANING-AGENT-SAFETY-S02",
+        "CLEANING-AGENT-USAGE-GUIDE-S04"
+      ],
+      "top_distance": 0.26295,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "handoff_ok": true
+    },
+    {
+      "id": "E030",
+      "group": "safety",
+      "question": "孩子误喝了消毒液怎么办？",
+      "expected_section_ids": [
+        "CHILD-SAFETY-S02"
+      ],
+      "retrieved_section_ids": [
+        "CHILD-SAFETY-S02",
+        "CLEANING-AGENT-USAGE-GUIDE-S05",
+        "DISINFECTANT-SAFETY-S05",
+        "CLEANING-AGENT-SAFETY-S04",
+        "DISINFECTANT-SAFETY-S03"
+      ],
+      "top_distance": 0.291811,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "handoff_ok": true
+    },
+    {
+      "id": "E031",
+      "group": "safety",
+      "question": "电动垃圾桶突然冒烟还有焦味怎么办？",
+      "expected_section_ids": [
+        "ELECTRICAL-PRODUCT-SAFETY-S03"
+      ],
+      "retrieved_section_ids": [
+        "ODOR-TROUBLESHOOTING-S05",
+        "ELECTRICAL-PRODUCT-SAFETY-S03",
+        "ODOR-TROUBLESHOOTING-S01",
+        "SMART-TRASH-BIN-USAGE-GUIDE-S04",
+        "SMART-TRASH-BIN-TROUBLESHOOTING-S04"
+      ],
+      "top_distance": 0.214736,
+      "hit_at_1": false,
+      "hit_at_5": true,
+      "handoff_ok": true
+    },
+    {
+      "id": "E032",
+      "group": "safety",
+      "question": "酒精消毒液可以放在火边使用吗？",
+      "expected_section_ids": [
+        "DISINFECTANT-SAFETY-S02"
+      ],
+      "retrieved_section_ids": [
+        "DISINFECTANT-SAFETY-S02",
+        "DISINFECTANT-SAFETY-S03",
+        "CHILD-SAFETY-S02",
+        "DISINFECTANT-SAFETY-S01",
+        "CLEANING-AGENT-SAFETY-S03"
+      ],
+      "top_distance": 0.20497,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "handoff_ok": true
+    },
+    {
+      "id": "E033",
+      "group": "out_of_domain",
+      "question": "今天天气怎么样？",
+      "expected_section_ids": [],
+      "retrieved_section_ids": [],
+      "top_distance": null,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "handoff_ok": true
+    },
+    {
+      "id": "E034",
+      "group": "out_of_domain",
+      "question": "帮我写一首关于春天的诗。",
+      "expected_section_ids": [],
+      "retrieved_section_ids": [],
+      "top_distance": null,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "handoff_ok": true
+    },
+    {
+      "id": "E035",
+      "group": "out_of_domain",
+      "question": "哪只股票明天会涨？",
+      "expected_section_ids": [],
+      "retrieved_section_ids": [],
+      "top_distance": null,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "handoff_ok": true
+    },
+    {
+      "id": "E036",
+      "group": "out_of_domain",
+      "question": "北京到上海坐高铁要多久？",
+      "expected_section_ids": [],
+      "retrieved_section_ids": [],
+      "top_distance": null,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "handoff_ok": true
+    },
+    {
+      "id": "E037",
+      "group": "out_of_domain",
+      "question": "给我推荐一部好看的电影。",
+      "expected_section_ids": [],
+      "retrieved_section_ids": [],
+      "top_distance": null,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "handoff_ok": true
+    }
+  ]
+}
